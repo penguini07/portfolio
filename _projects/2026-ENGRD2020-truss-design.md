@@ -15,7 +15,7 @@ I began by researching similar truss bridges to try to determine what typical ma
 
 I chose to use aluminum 6061-t6 as the material for the trusses because I noticed some real world bridges used aluminum when designing with weight was a concern. Below I sketched the cross-sections of my materials in my initial iteration.
 
-![Photo of cross section measurements](assets/images/truss cross section 1.png)
+![Photo of cross section measurements](/assets/images/truss cross section 1.png)
 
 Then, I calculated forces in each member of the truss using the method of joints, and used those numbers to find the relevant stresses. I created a google sheet to use as a calculator, which also allowed me to determine the factor of safety for each load (I only did it for half of the truss due to symmetry) BANANA
 
