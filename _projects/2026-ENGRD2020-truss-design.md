@@ -21,7 +21,7 @@ Then, I calculated forces in each member of the truss using the method of joints
 
 ![Photo of calcs 1]("assets/images/truss calcs 1.png")
 
-![Photo of calcs 2](assets/images/truss calcs 2.png)
+![Photo of calcs 2]("/assets/images/truss calcs 2.png")
 
 ![Photo of sheet](assets/images/truss sheet old.png)
 
