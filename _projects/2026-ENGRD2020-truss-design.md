@@ -3,7 +3,7 @@ layout: project
 title: ENGRD 2020 Truss Problem
 description: Statics bridge design problem
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/trussgi 1.png
+image: /assets/images/truss 1.png
 imagealt: sketch of a truss bridge
 ---
 
