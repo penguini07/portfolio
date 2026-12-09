@@ -11,7 +11,7 @@ As part of a class project for ENGRD 2020 - Statics and Mechanics of Solids, I d
 
 I began by researching similar truss bridges to try to determine what typical materials and truss designs for a pedestrian bridge, and I arrived at a design featuring four square trusses with diagonal supports at 45°. I decided I wanted the areas in different colors depicted below to be different materials for consistency.
 
-![Photo of initial sketch](assets/images/truss-1.png)
+![Photo of initial sketch](portfolio/assets/images/truss-1.png)
 
 I chose to use aluminum 6061-t6 as the material for the trusses because I noticed some real world bridges used aluminum when designing with weight was a concern. Below I sketched the cross-sections of my materials in my initial iteration.
 
