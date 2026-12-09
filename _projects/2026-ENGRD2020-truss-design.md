@@ -31,4 +31,4 @@ Based on this data, I realized I could keep a factor of safety > 2 with a lot le
 
 ![Photo of new work](..assets/images/truss-sheet.png)
 
-![Photo of new s](/assets/images/truss-bridge-sketch.png)
+![Photo of new s](/portfolio/assets/images/truss-bridge-sketch.png)
