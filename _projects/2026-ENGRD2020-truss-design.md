@@ -19,7 +19,7 @@ I chose to use aluminum 6061-t6 as the material for the trusses because I notice
 
 Then, I calculated forces in each member of the truss using the method of joints, and used those numbers to find the relevant stresses. I created a google sheet to use as a calculator, which also allowed me to determine the factor of safety for each load (I only did it for half of the truss due to symmetry)
 
-![Photo of calcs 1](./assets/images/truss-calcs-1.png)
+![Photo of calcs 1](./portfolio/assets/images/truss-calcs-1.png)
 
 ![Photo of calcs 2](../assets/images/truss-calcs-2.png)
 
